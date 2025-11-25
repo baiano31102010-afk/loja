@@ -1,0 +1,413 @@
+:root {
+    --cor-fundo-principal: #fbf9f1;
+    --cor-texto-principal: #333;
+    --cor-cabecalho: #222;
+    --cor-link-padrao: #ffeaea; /* Vermelho original */
+    --cor-link-hover: #ff0000c7; /* Laranja/marrom do hover */
+    --cor-texto-claro: white;
+}
+.banner h1 {
+    /* ... (outros estilos) ... */
+    transition: 0.3s ease-in-out; 
+}
+
+/* E adicione a regra de hover */
+.banner h1:hover {
+    transform: scale(1.02); /* Faz o título crescer levemente ao passar o mouse */
+    cursor: pointer;
+}
+
+/* 2. Importação de Fontes */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@400;600;700&display=swap');
+
+/* 3. Estilos Base (Body) */
+body {
+    font-family: 'Poppins', sans-serif; /* Poppins é uma sans-serif. Se Playfair Display é para títulos, Poppins é um bom padrão. */
+    margin: 0;
+    background-color: var(--cor-fundo-principal);
+    color: var(--cor-texto-principal);
+    /* Se você preferir Playfair Display como a principal: font-family: 'Playfair Display', serif; */
+}
+
+/* 4. Estilos do Cabeçalho (.header) */
+.header {
+    background-color: var(--cor-cabecalho);
+    color: var(--cor-texto-claro);
+    padding: 10px 40px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2); /* Sombra um pouco mais escura */
+}
+
+.cabecalho-secao img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 5px solid #da0000;
+    margin-left: 20px; /* Adiciona espaço à esquerda da imagem */
+    /* Garante que a imagem se ajuste ao tamanho */
+    flex-shrink: 0; 
+}
+
+/* 2. ESTILO FLEXBOX PARA ALINHAR TÍTULO E IMAGEM */
+.cabecalho-secao {
+    display: flex; /* Habilita o Flexbox */
+    align-items: center; /* Centraliza a imagem e o título verticalmente */
+    justify-content: center; /* Centraliza todo o bloco (título + imagem) horizontalmente na página */
+    margin-bottom: 20px; /* Adiciona um pouco de espaço abaixo do cabeçalho */
+}
+
+/* Se você precisar que o título não quebre linha */
+.cabecalho-secao .titulo-secao {
+    white-space: nowrap; 
+}
+
+img{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 5px solid #da0000;
+}
+.header {
+    display: flex;
+    justify-content: space-between; /* Alinha logo à esquerda e links à direita */
+    align-items: center;
+    /* ... (outros estilos) ... */
+}
+
+/* 5. Estilos de Navegação (Nav Container) */
+nav {
+    display: flex;
+    justify-content: flex-end; /* Alinha os links à direita */
+    align-items: center;
+    max-width: 1200px; /* Limita a largura do conteúdo da navegação */
+    margin: 0 auto; /* Centraliza a nav dentro do header */
+}
+
+/* 6. Estilos dos Links */
+a {
+    color: var(--cor-link-padrao); /* Cor padrão para todos os links, se não estiverem na nav */
+    text-decoration: none;
+    transition: color 0.3s; /* Transição para suavizar a mudança de cor */
+}
+
+a:hover {
+    color: var(--cor-link-hover);
+}
+
+/* 7. Estilos dos Links de Navegação */
+nav a {
+    color: var(--cor-texto-claro); /* Links da nav são brancos (cor do cabeçalho) */
+    margin-left: 30px; 
+    font-weight: 600;
+    /* Preparação para o efeito de borda: */
+    border-bottom: 0.1rem solid transparent; 
+    padding-bottom: 0.5rem; /* Adiciona padding-bottom padrão para evitar o "pulo" no hover */
+    transition: color 0.3s, border-bottom 0.3s, font-size 0.3s; /* Adiciona transição também para a borda */
+}
+
+/* 8. Efeito Hover dos Links de Navegação */
+nav a:hover {
+    color: var(--cor-link-hover); /* Muda a cor do texto no hover */
+    border-bottom: 0.1rem solid var(--cor-link-hover); /* Apenas muda a cor da borda, mantendo a altura */
+    /* Removi a alteração de font-size para evitar o 'pulo' do layout */
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    background-color: #f8f8f8; /* Fundo leve */
+}
+
+header {
+    background-color: #333;
+    color: rgb(255, 255, 255);
+    padding: 15px 0;
+}
+
+a{
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap');
+
+body{
+    font-family: 'Poppins', serif;
+    margin: 0;
+    background-color: #fbf9f1;
+    color: #333;
+}
+
+a{
+    color: #000000;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+a :hover{
+    color: #000000;
+}
+
+nav {
+    display: flex; /* Para alinhar itens lado a lado */
+    justify-content: center; /* Centraliza os itens horizontalmente */
+    align-items: center;
+}
+
+.header{
+    background-color: #222;
+    color: white;
+    padding: 10px 40px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.header {
+    display: flex;
+    justify-content: space-between; /* Alinha logo à esquerda e links à direita */
+    align-items: center;
+    /* ... (outros estilos) ... */
+}
+
+nav {
+    display: flex;
+    justify-content: flex-end; 
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+nav a {
+    color: rgb(255, 255, 255); 
+    margin-left: 30px; 
+    font-weight: 600;
+}
+
+/* Estilo do Texto Descritivo (H3) */
+.texto-principal {
+  max-width: 600px; /* Limite a largura para leitura ideal */
+    z-index: 1; /* Acima do overlay */
+    padding: 25px 40px;
+    background-color: rgba(255, 255, 255, 0.95); /* Fundo branco quase sólido */
+    border-radius: 10px; /* Cantos suaves */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3); /* Sombra forte para criar profundidade */
+    margin-top: 30px; /* Mais espaçamento do título */
+    /* Garante que o texto dentro seja escuro */
+    color: #333;
+}
+
+.texto-principal h3 {
+   font-family: 'Poppins', sans-serif;
+    font-size: 1.2rem;
+    line-height: 1.7; /* Mais espaçamento entre linhas, melhora a legibilidade */
+    font-weight: 400; /* Mais leve */
+    margin: 0;
+}
+
+.texto-principal h3 strong {
+    font-weight: 600;
+    color: #A52A2A; /* Um toque de cor (Marrom/Vinho) */
+}
+
+#btn-carrinho {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 1.5rem;
+    cursor: pointer;
+    margin-left: 20px;
+}
+
+.secao-sobre .titulo-secao {
+    color: red; /* Ou #FF0000 */ 
+}
+
+.secao-sobre .container {
+    max-width: 1200px; /* Largura máxima para centralizar o conteúdo */
+    margin: 0 auto; /* Centraliza o contêiner na página */
+    font-size: 50px;
+}
+
+.texto-principal{
+    font-size: 25px;
+    
+}
+
+.conteudo-principal .introducao-texto {
+    text-align: center; /* Centraliza o texto */
+    font-size: 1.7rem; /* Torna o texto um pouco maior */
+    color: #333; /* Cor de texto mais escura, para leitura */
+    margin-top: 1px; /* Adiciona um pequeno espaçamento acima do texto */
+    padding: 0 05px; /* Adiciona um pequeno respiro nas laterais em telas menores */
+}
+
+.produtos-container {
+    display: grid;
+    /* 3 colunas em telas maiores, ou ajuste automaticamente */
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    padding: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.produto-card img{
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+}
+
+.produto-card{
+    /* Mantenha a imagem e o conteúdo em ordem vertical */
+    display: flex; 
+    flex-direction: column; 
+    
+    /* 💡 Ação para Compactar: */
+    width: 300px; /* Largura fixa. Mude para 250px ou 280px para compactar mais. */
+    /* ou */
+    /* max-width: 300px; */
+    
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden; /* Garante que a imagem não saia dos cantos arredondados */
+    margin: 15px; /
+}
+
+.produto-card-info {
+    /* 💡 Ação para Compactar: */
+    padding: 10px 15px; /* Reduza para valores menores (ex: de 20px para 10px 15px) */
+    text-align: center; /* Centraliza o texto (opcional, mas comum em cards) */
+}
+
+/* Reduza também a margem do título e do preço */
+.produto-card-info h3 {
+    font-size: 1.1em;
+    margin-top: 5px; /* Reduz margem superior */
+    margin-bottom: 5px; /* Reduz margem inferior */
+}
+
+.produto-card-info .preco {
+    margin-bottom: 10px; /* Reduz margem antes do botão */
+}
+
+.produto-card {
+    background-color: white;
+    border: none; /* Remova a borda simples */
+    padding: 0; /* Remova o padding do card, mova-o para o conteúdo interno */
+    text-align: left; /* Alinhamento à esquerda */
+    border-radius: 8px;
+    overflow: hidden; /* Garante que a imagem se ajuste ao canto */
+    box-shadow: 0 5px 15px rgba(255, 0, 0, 0.623); /* Sombra suave e mais elegante */
+    transition:0.3s;
+}
+
+.produto-card:hover {
+    transform: translateY(-5px); /* Efeito sutil ao passar o mouse */
+    box-shadow: 0 8px 20px rgba(255, 20, 20, 0.788);
+}
+
+.produto-card img {
+    width: 100%;
+    height: 350px; /* Altura fixa para consistência */
+    object-fit: cover; /* Recorta a imagem para preencher a área */
+}
+
+.produto-card-info {
+    padding: 15px;
+}
+
+.produto-card h3 {
+    font-size: 1.2rem;
+    margin-top: 0;
+    margin-bottom: 5px;
+    color: #A83A3A;
+}
+
+.preco {
+    font-weight: 700;
+    color: #000000; /* Cor de destaque */
+    margin-bottom: 15px;
+}
+
+.adicionar-carrinho {
+    background-color: #A83A3A; /* Cor de fundo do botão */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 600;
+    width: 100%;
+    transition:  0.3s;
+}
+
+.adicionar-carrinho:hover {
+    background-color: #ff8d85;
+}
+
+.produtos-container {
+    display: grid;
+    /* Cria colunas responsivas para os produtos */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    padding: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.produto-card {
+    background-color: white;
+    border: 1px solid #ddd;
+    padding: 20px;
+    text-align: center;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(255, 40, 40, 0.1);
+}
+
+.produto-card img {
+    max-width: 100%;
+    height: auto;
+}
+
+.produtos-container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 20px 0;
+}
+
+.produto-card{
+    width: 300px;
+    margin: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.main-footer {
+    background-color: #222;
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+    border-top: 5px solid #A83A3A; /* Linha de destaque no topo */
+}
+
+.footer-section h3 {
+    color: #D98C3F; /* Cor de destaque para títulos */
+    margin-bottom: 15px;
+    font-family: 'Playfair Display', serif;
+}
+
+.main-footer a {
+    color: #FBF9F1; /* Links claros no rodapé escuro */
+    margin-left: 5px;
+}
+
+.main-footer p {
+    margin: 5px 0;
+}
